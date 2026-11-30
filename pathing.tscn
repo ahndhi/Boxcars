@@ -1,29 +1,29 @@
 [gd_scene format=3 uid="uid://b6u18nrsceoj3"]
 
 [ext_resource type="Script" uid="uid://p13rfadvri44" path="res://pathing.gd" id="1_uldt0"]
-[ext_resource type="Texture2D" uid="uid://eot7fdajtyij" path="res://art/paths/gamap1-1.png" id="2_lrg5r"]
 [ext_resource type="Shader" uid="uid://dach35waw81lv" path="res://pathing.gdshader" id="2_vjx27"]
-[ext_resource type="Texture2D" uid="uid://vtft4dds1po6" path="res://art/paths/gamap1-2.png" id="3_vjx27"]
-[ext_resource type="Texture2D" uid="uid://cn2chdn2ao3bb" path="res://art/paths/gamap2-1.png" id="4_llj07"]
-[ext_resource type="Texture2D" uid="uid://dv07eavgowaxb" path="res://art/paths/gamap2-2.png" id="5_u1kq2"]
-[ext_resource type="Texture2D" uid="uid://bg656kb5iy4w2" path="res://art/paths/gamap3-1.png" id="6_8qg1d"]
-[ext_resource type="Texture2D" uid="uid://f674mscn1v52" path="res://art/paths/gamap3-2.png" id="7_lg8bx"]
-[ext_resource type="Texture2D" uid="uid://cjsc37brnpbfx" path="res://art/paths/gamap3-3.png" id="8_3ecfr"]
-[ext_resource type="Texture2D" uid="uid://cdaan8cq43we6" path="res://art/paths/gamap3-4.png" id="9_urqnl"]
-[ext_resource type="Texture2D" uid="uid://k2q2qqdebgoc" path="res://art/paths/gamap4-1.png" id="10_gvfcq"]
-[ext_resource type="Texture2D" uid="uid://b0mh04yjn42ti" path="res://art/paths/gamap4-2.png" id="11_3badq"]
-[ext_resource type="Texture2D" uid="uid://drpdmfyt0fi2t" path="res://art/paths/gamap4-3.png" id="12_v1dak"]
-[ext_resource type="Texture2D" uid="uid://dje87cvluhgy" path="res://art/paths/gamap5-1.png" id="13_o10ko"]
-[ext_resource type="Texture2D" uid="uid://c653e7hld6i8" path="res://art/paths/gamap5-2.png" id="14_f4dt3"]
-[ext_resource type="Texture2D" uid="uid://xmicgodldcqr" path="res://art/paths/gamap5-3.png" id="15_igoxf"]
-[ext_resource type="Texture2D" uid="uid://byrtmehkwpqvo" path="res://art/paths/gamap5-4.png" id="16_a7yim"]
-[ext_resource type="Texture2D" uid="uid://dddr8j8ehwkqk" path="res://art/paths/gamap5-5.png" id="17_1n1t8"]
-[ext_resource type="Texture2D" uid="uid://b1ctwuo6loemb" path="res://art/paths/gamap6-1.png" id="18_517aq"]
-[ext_resource type="Texture2D" uid="uid://d2ygh1y8nkpjm" path="res://art/paths/gamap6-2.png" id="19_gf827"]
-[ext_resource type="Texture2D" uid="uid://bxcf20yevb8lb" path="res://art/paths/gamap6-3.png" id="20_e40uq"]
-[ext_resource type="Texture2D" uid="uid://cyleuwf7dqtvk" path="res://art/paths/gamap6-4.png" id="21_433nf"]
-[ext_resource type="Texture2D" uid="uid://bad2ewl6fjdb" path="res://art/paths/gamap7-1.png" id="22_vep4u"]
-[ext_resource type="Texture2D" uid="uid://btrdsdhhn4aij" path="res://art/paths/gamap7-2.png" id="23_oobmm"]
+[ext_resource type="Texture2D" uid="uid://byr1jm21xo37a" path="res://art/paths/vgamap1-1.png" id="3_lrg5r"]
+[ext_resource type="Texture2D" uid="uid://bphtiecxwqa7j" path="res://art/paths/vgamap1-2.png" id="4_vjx27"]
+[ext_resource type="Texture2D" uid="uid://dtm1m6x043qte" path="res://art/paths/vgamap2-1.png" id="5_llj07"]
+[ext_resource type="Texture2D" uid="uid://ctjkcv4pan88x" path="res://art/paths/vgamap2-2.png" id="6_u1kq2"]
+[ext_resource type="Texture2D" uid="uid://bq0wbe47ncyvy" path="res://art/paths/vgamap3-1.png" id="7_8qg1d"]
+[ext_resource type="Texture2D" uid="uid://ck0xchapfa3od" path="res://art/paths/vgamap3-2.png" id="8_lg8bx"]
+[ext_resource type="Texture2D" uid="uid://d0bgp8v57nr5n" path="res://art/paths/vgamap3-3.png" id="9_3ecfr"]
+[ext_resource type="Texture2D" uid="uid://bhvfbykyhiqnc" path="res://art/paths/vgamap3-4.png" id="10_urqnl"]
+[ext_resource type="Texture2D" uid="uid://dv8xmj2tid4f4" path="res://art/paths/vgamap4-1.png" id="11_gvfcq"]
+[ext_resource type="Texture2D" uid="uid://bgxkmk5pkchc5" path="res://art/paths/vgamap4-2.png" id="12_3badq"]
+[ext_resource type="Texture2D" uid="uid://djo8pxylyt0v8" path="res://art/paths/vgamap4-3.png" id="13_v1dak"]
+[ext_resource type="Texture2D" uid="uid://bavqguiwo7o0y" path="res://art/paths/vgamap5-1.png" id="14_o10ko"]
+[ext_resource type="Texture2D" uid="uid://dp10udoaiwdij" path="res://art/paths/vgamap5-2.png" id="15_f4dt3"]
+[ext_resource type="Texture2D" uid="uid://dsrk85ctc27gy" path="res://art/paths/vgamap5-3.png" id="16_igoxf"]
+[ext_resource type="Texture2D" uid="uid://db62jfu0mblo0" path="res://art/paths/vgamap5-4.png" id="17_a7yim"]
+[ext_resource type="Texture2D" uid="uid://cxxqrxa5d18am" path="res://art/paths/vgamap5-5.png" id="18_1n1t8"]
+[ext_resource type="Texture2D" uid="uid://bbwvucbq37j1f" path="res://art/paths/vgamap6-1.png" id="19_517aq"]
+[ext_resource type="Texture2D" uid="uid://ldwqd4vvod2g" path="res://art/paths/vgamap6-2.png" id="20_gf827"]
+[ext_resource type="Texture2D" uid="uid://bephso0qyi861" path="res://art/paths/vgamap6-3.png" id="21_e40uq"]
+[ext_resource type="Texture2D" uid="uid://d3yp7offjkhkl" path="res://art/paths/vgamap6-4.png" id="22_433nf"]
+[ext_resource type="Texture2D" uid="uid://bs4twfkhb1ot1" path="res://art/paths/vgamap7-1.png" id="23_vep4u"]
+[ext_resource type="Texture2D" uid="uid://b16x4w6uj5dyo" path="res://art/paths/vgamap7-2.png" id="24_oobmm"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_r0yl1"]
 shader = ExtResource("2_vjx27")
@@ -46,10 +46,10 @@ material = SubResource("ShaderMaterial_r0yl1")
 use_parent_material = true
 layout_mode = 0
 offset_left = 10.0
-offset_top = 26.0
+offset_top = 30.0
 offset_right = 530.0
-offset_bottom = 269.0
-texture = ExtResource("2_lrg5r")
+offset_bottom = 930.0
+texture = ExtResource("3_lrg5r")
 expand_mode = 1
 stretch_mode = 5
 
@@ -59,10 +59,10 @@ material = SubResource("ShaderMaterial_u1kq2")
 use_parent_material = true
 layout_mode = 0
 offset_left = 10.0
-offset_top = 26.0
+offset_top = 30.0
 offset_right = 530.0
-offset_bottom = 269.0
-texture = ExtResource("3_vjx27")
+offset_bottom = 930.0
+texture = ExtResource("4_vjx27")
 expand_mode = 1
 stretch_mode = 5
 
@@ -72,10 +72,10 @@ material = SubResource("ShaderMaterial_u1kq2")
 use_parent_material = true
 layout_mode = 0
 offset_left = 10.0
-offset_top = 26.0
+offset_top = 30.0
 offset_right = 530.0
-offset_bottom = 269.0
-texture = ExtResource("4_llj07")
+offset_bottom = 930.0
+texture = ExtResource("5_llj07")
 expand_mode = 1
 stretch_mode = 5
 
@@ -85,10 +85,10 @@ material = SubResource("ShaderMaterial_u1kq2")
 use_parent_material = true
 layout_mode = 0
 offset_left = 10.0
-offset_top = 26.0
+offset_top = 30.0
 offset_right = 530.0
-offset_bottom = 269.0
-texture = ExtResource("5_u1kq2")
+offset_bottom = 930.0
+texture = ExtResource("6_u1kq2")
 expand_mode = 1
 stretch_mode = 5
 
@@ -98,10 +98,10 @@ material = SubResource("ShaderMaterial_u1kq2")
 use_parent_material = true
 layout_mode = 0
 offset_left = 10.0
-offset_top = 26.0
+offset_top = 30.0
 offset_right = 530.0
-offset_bottom = 269.0
-texture = ExtResource("6_8qg1d")
+offset_bottom = 930.0
+texture = ExtResource("7_8qg1d")
 expand_mode = 1
 stretch_mode = 5
 
@@ -111,10 +111,10 @@ material = SubResource("ShaderMaterial_u1kq2")
 use_parent_material = true
 layout_mode = 0
 offset_left = 10.0
-offset_top = 26.0
+offset_top = 30.0
 offset_right = 530.0
-offset_bottom = 269.0
-texture = ExtResource("7_lg8bx")
+offset_bottom = 930.0
+texture = ExtResource("8_lg8bx")
 expand_mode = 1
 stretch_mode = 5
 
@@ -124,10 +124,10 @@ material = SubResource("ShaderMaterial_u1kq2")
 use_parent_material = true
 layout_mode = 0
 offset_left = 10.0
-offset_top = 26.0
+offset_top = 30.0
 offset_right = 530.0
-offset_bottom = 269.0
-texture = ExtResource("8_3ecfr")
+offset_bottom = 930.0
+texture = ExtResource("9_3ecfr")
 expand_mode = 1
 stretch_mode = 5
 
@@ -137,10 +137,10 @@ material = SubResource("ShaderMaterial_u1kq2")
 use_parent_material = true
 layout_mode = 0
 offset_left = 10.0
-offset_top = 26.0
+offset_top = 30.0
 offset_right = 530.0
-offset_bottom = 269.0
-texture = ExtResource("9_urqnl")
+offset_bottom = 930.0
+texture = ExtResource("10_urqnl")
 expand_mode = 1
 stretch_mode = 5
 
@@ -150,10 +150,10 @@ material = SubResource("ShaderMaterial_u1kq2")
 use_parent_material = true
 layout_mode = 0
 offset_left = 10.0
-offset_top = 26.0
+offset_top = 30.0
 offset_right = 530.0
-offset_bottom = 269.0
-texture = ExtResource("10_gvfcq")
+offset_bottom = 930.0
+texture = ExtResource("11_gvfcq")
 expand_mode = 1
 stretch_mode = 5
 
@@ -163,10 +163,10 @@ material = SubResource("ShaderMaterial_u1kq2")
 use_parent_material = true
 layout_mode = 0
 offset_left = 10.0
-offset_top = 26.0
+offset_top = 30.0
 offset_right = 530.0
-offset_bottom = 269.0
-texture = ExtResource("11_3badq")
+offset_bottom = 930.0
+texture = ExtResource("12_3badq")
 expand_mode = 1
 stretch_mode = 5
 
@@ -176,10 +176,10 @@ material = SubResource("ShaderMaterial_u1kq2")
 use_parent_material = true
 layout_mode = 0
 offset_left = 10.0
-offset_top = 26.0
+offset_top = 30.0
 offset_right = 530.0
-offset_bottom = 269.0
-texture = ExtResource("12_v1dak")
+offset_bottom = 930.0
+texture = ExtResource("13_v1dak")
 expand_mode = 1
 stretch_mode = 5
 
@@ -189,10 +189,10 @@ material = SubResource("ShaderMaterial_u1kq2")
 use_parent_material = true
 layout_mode = 0
 offset_left = 10.0
-offset_top = 26.0
+offset_top = 30.0
 offset_right = 530.0
-offset_bottom = 269.0
-texture = ExtResource("13_o10ko")
+offset_bottom = 930.0
+texture = ExtResource("14_o10ko")
 expand_mode = 1
 stretch_mode = 5
 
@@ -202,10 +202,10 @@ material = SubResource("ShaderMaterial_u1kq2")
 use_parent_material = true
 layout_mode = 0
 offset_left = 10.0
-offset_top = 26.0
+offset_top = 30.0
 offset_right = 530.0
-offset_bottom = 269.0
-texture = ExtResource("14_f4dt3")
+offset_bottom = 930.0
+texture = ExtResource("15_f4dt3")
 expand_mode = 1
 stretch_mode = 5
 
@@ -215,10 +215,10 @@ material = SubResource("ShaderMaterial_u1kq2")
 use_parent_material = true
 layout_mode = 0
 offset_left = 10.0
-offset_top = 26.0
+offset_top = 30.0
 offset_right = 530.0
-offset_bottom = 269.0
-texture = ExtResource("15_igoxf")
+offset_bottom = 930.0
+texture = ExtResource("16_igoxf")
 expand_mode = 1
 stretch_mode = 5
 
@@ -228,10 +228,10 @@ material = SubResource("ShaderMaterial_u1kq2")
 use_parent_material = true
 layout_mode = 0
 offset_left = 10.0
-offset_top = 26.0
+offset_top = 30.0
 offset_right = 530.0
-offset_bottom = 269.0
-texture = ExtResource("16_a7yim")
+offset_bottom = 930.0
+texture = ExtResource("17_a7yim")
 expand_mode = 1
 stretch_mode = 5
 
@@ -241,10 +241,10 @@ material = SubResource("ShaderMaterial_u1kq2")
 use_parent_material = true
 layout_mode = 0
 offset_left = 10.0
-offset_top = 26.0
+offset_top = 30.0
 offset_right = 530.0
-offset_bottom = 269.0
-texture = ExtResource("17_1n1t8")
+offset_bottom = 930.0
+texture = ExtResource("18_1n1t8")
 expand_mode = 1
 stretch_mode = 5
 
@@ -254,10 +254,10 @@ material = SubResource("ShaderMaterial_u1kq2")
 use_parent_material = true
 layout_mode = 0
 offset_left = 10.0
-offset_top = 26.0
+offset_top = 30.0
 offset_right = 530.0
-offset_bottom = 269.0
-texture = ExtResource("18_517aq")
+offset_bottom = 930.0
+texture = ExtResource("19_517aq")
 expand_mode = 1
 stretch_mode = 5
 
@@ -267,10 +267,10 @@ material = SubResource("ShaderMaterial_u1kq2")
 use_parent_material = true
 layout_mode = 0
 offset_left = 10.0
-offset_top = 26.0
+offset_top = 30.0
 offset_right = 530.0
-offset_bottom = 269.0
-texture = ExtResource("19_gf827")
+offset_bottom = 930.0
+texture = ExtResource("20_gf827")
 expand_mode = 1
 stretch_mode = 5
 
@@ -280,10 +280,10 @@ material = SubResource("ShaderMaterial_u1kq2")
 use_parent_material = true
 layout_mode = 0
 offset_left = 10.0
-offset_top = 26.0
+offset_top = 30.0
 offset_right = 530.0
-offset_bottom = 269.0
-texture = ExtResource("20_e40uq")
+offset_bottom = 930.0
+texture = ExtResource("21_e40uq")
 expand_mode = 1
 stretch_mode = 5
 
@@ -293,10 +293,10 @@ material = SubResource("ShaderMaterial_u1kq2")
 use_parent_material = true
 layout_mode = 0
 offset_left = 10.0
-offset_top = 26.0
+offset_top = 30.0
 offset_right = 530.0
-offset_bottom = 269.0
-texture = ExtResource("21_433nf")
+offset_bottom = 930.0
+texture = ExtResource("22_433nf")
 expand_mode = 1
 stretch_mode = 5
 
@@ -306,10 +306,10 @@ material = SubResource("ShaderMaterial_u1kq2")
 use_parent_material = true
 layout_mode = 0
 offset_left = 10.0
-offset_top = 26.0
+offset_top = 30.0
 offset_right = 530.0
-offset_bottom = 269.0
-texture = ExtResource("22_vep4u")
+offset_bottom = 930.0
+texture = ExtResource("23_vep4u")
 expand_mode = 1
 stretch_mode = 5
 
@@ -319,9 +319,9 @@ material = SubResource("ShaderMaterial_u1kq2")
 use_parent_material = true
 layout_mode = 0
 offset_left = 10.0
-offset_top = 26.0
+offset_top = 30.0
 offset_right = 530.0
-offset_bottom = 269.0
-texture = ExtResource("23_oobmm")
+offset_bottom = 930.0
+texture = ExtResource("24_oobmm")
 expand_mode = 1
 stretch_mode = 5

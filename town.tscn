@@ -1,0 +1,1106 @@
+[gd_scene format=3 uid="uid://ci168ca6u72tb"]
+
+[ext_resource type="Texture2D" uid="uid://c52q28gmautgu" path="res://art/encyclopaediaofc00boss_0051.jpg" id="1_dwdjc"]
+[ext_resource type="Script" uid="uid://cf6f8fbfll3hi" path="res://town.gd" id="1_nki3b"]
+[ext_resource type="Texture2D" uid="uid://clky62arhqo3x" path="res://art/towns/bathburg.png" id="2_dwdjc"]
+[ext_resource type="Shader" uid="uid://ctllw1oyjfuxg" path="res://town-pulse.gdshader" id="3_gwqsq"]
+[ext_resource type="FontFile" uid="uid://bne4s34eh2v67" path="res://fonts/PaletteMosaic-Regular.ttf" id="3_lxbdl"]
+[ext_resource type="Texture2D" uid="uid://bbufcbnydvx0v" path="res://art/store-icon.png" id="4_nki3b"]
+[ext_resource type="Texture2D" uid="uid://jy41i4n54ons" path="res://art/roller-icon.png" id="6_tkreh"]
+[ext_resource type="Texture2D" uid="uid://bivrgo6copmnj" path="res://art/towns/jopronis.png" id="7_525j1"]
+[ext_resource type="Texture2D" uid="uid://dhs2ys1fuw31m" path="res://art/towns/sportsylvania.png" id="8_mqebe"]
+[ext_resource type="Texture2D" uid="uid://bbbu2vgosyafs" path="res://art/towns/greeb.png" id="9_kjw1v"]
+[ext_resource type="Texture2D" uid="uid://cfeidi1k06vvv" path="res://art/towns/tartansburg.png" id="10_gttat"]
+[ext_resource type="Texture2D" uid="uid://bv6fiek8wmgi4" path="res://art/boss-icon.png" id="11_civ0g"]
+[ext_resource type="Texture2D" uid="uid://bbnj5doxe3hbx" path="res://art/towns/marbul.png" id="12_gttat"]
+[ext_resource type="Texture2D" uid="uid://g426vpkhxlav" path="res://art/towns/splem.png" id="13_civ0g"]
+[ext_resource type="Texture2D" uid="uid://bgtq00qlfigp4" path="res://art/towns/fourtsyltonia.png" id="14_civ0g"]
+[ext_resource type="Texture2D" uid="uid://ckqoro0alge0t" path="res://art/towns/furpin.png" id="15_2k44d"]
+[ext_resource type="Texture2D" uid="uid://yi2i6j2x36q3" path="res://art/optRoller-icon.png" id="15_ypel8"]
+[ext_resource type="Texture2D" uid="uid://cbmongd5mylbu" path="res://art/towns/speddy.png" id="16_j4vhh"]
+[ext_resource type="Texture2D" uid="uid://c18y4auaeo0wj" path="res://art/towns/ourvette.png" id="17_2k44d"]
+[ext_resource type="Texture2D" uid="uid://dgv7vn4dwguxb" path="res://art/towns/burgle.png" id="18_0rrug"]
+[ext_resource type="Texture2D" uid="uid://d05mjopdjo5ww" path="res://art/towns/indigit.png" id="19_lxbdl"]
+[ext_resource type="Texture2D" uid="uid://bpn7486dknx1j" path="res://art/towns/kevvers.png" id="20_ypel8"]
+[ext_resource type="Texture2D" uid="uid://dsx00mv0w7g1t" path="res://art/towns/yubble.png" id="21_x0j2p"]
+[ext_resource type="Texture2D" uid="uid://cjt6yos774a76" path="res://art/towns/premature.png" id="22_4wtpc"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nwnlq"]
+bg_color = Color(0.15294118, 0.41568628, 0.48235294, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_color = Color(0, 0, 0, 0.38431373)
+shadow_size = 3
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_j2u2x"]
+shader = ExtResource("3_gwqsq")
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_nwnlq"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_so4mo"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_hs7j1"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_b1h1g"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4gmip"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_lces6"]
+shader = ExtResource("3_gwqsq")
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_j2u2x"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_25850"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_js50d"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_uovrm"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_1gemi"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_j4vhh"]
+shader = ExtResource("3_gwqsq")
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_yqyj6"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ajova"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_tsyqs"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_0rrug"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_lxbdl"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ypel8"]
+shader = ExtResource("3_gwqsq")
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_x0j2p"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4wtpc"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jthkt"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_45bq5"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4wb35"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0rrug"]
+bg_color = Color(0.8352941, 0.6117647, 0.21568628, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+shadow_color = Color(0, 0, 0, 0.32941177)
+shadow_size = 2
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lxbdl"]
+bg_color = Color(0.8030195, 0.5856158, 0.19725102, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+shadow_color = Color(0, 0, 0, 0.32941177)
+shadow_size = 2
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pk548"]
+bg_color = Color(0.8352941, 0.6117647, 0.21568628, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+expand_margin_left = 1.0
+expand_margin_top = 1.0
+expand_margin_right = 1.0
+expand_margin_bottom = 1.0
+shadow_color = Color(0, 0, 0, 0.19215687)
+shadow_size = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lanau"]
+bg_color = Color(0.8352941, 0.6117647, 0.21568628, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+shadow_size = 2
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vevtq"]
+bg_color = Color(0.8352941, 0.6117647, 0.21568628, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+shadow_color = Color(0, 0, 0, 0.32941177)
+shadow_size = 2
+
+[node name="Town" type="Control" unique_id=1426322826]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_nki3b")
+
+[node name="BG" type="TextureRect" parent="." unique_id=538567265]
+layout_mode = 0
+offset_left = -131.0
+offset_top = -33.0
+offset_right = 638.93024
+offset_bottom = 1002.0
+texture = ExtResource("1_dwdjc")
+expand_mode = 1
+
+[node name="Panel" type="Panel" parent="." unique_id=1548001453]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 520.0
+offset_bottom = 940.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_nwnlq")
+
+[node name="bathburg" type="Control" parent="." unique_id=1593336449]
+visible = false
+anchors_preset = 0
+
+[node name="bathburgMap" type="TextureRect" parent="bathburg" unique_id=156212734]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 520.0
+offset_bottom = 940.0
+texture = ExtResource("2_dwdjc")
+
+[node name="bathburgStore1" type="Button" parent="bathburg" unique_id=609183383]
+material = SubResource("ShaderMaterial_j2u2x")
+layout_mode = 0
+offset_left = 197.0
+offset_top = 515.0
+offset_right = 221.0
+offset_bottom = 539.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_nwnlq")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_so4mo")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_hs7j1")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_b1h1g")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_4gmip")
+icon = ExtResource("4_nki3b")
+
+[node name="bathburgBattle1" type="Button" parent="bathburg" unique_id=624046054]
+material = SubResource("ShaderMaterial_lces6")
+layout_mode = 0
+offset_left = 208.0
+offset_top = 307.0
+offset_right = 232.0
+offset_bottom = 331.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_j2u2x")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_25850")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_js50d")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_uovrm")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_1gemi")
+icon = ExtResource("6_tkreh")
+
+[node name="jopronis" type="Control" parent="." unique_id=1365298936]
+visible = false
+anchors_preset = 0
+
+[node name="jopronisMap" type="TextureRect" parent="jopronis" unique_id=570388555]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 520.0
+offset_bottom = 940.0
+texture = ExtResource("7_525j1")
+
+[node name="jopronisStore1" type="Button" parent="jopronis" unique_id=204826258]
+material = SubResource("ShaderMaterial_j2u2x")
+layout_mode = 0
+offset_left = 311.0
+offset_top = 494.0
+offset_right = 335.0
+offset_bottom = 518.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_nwnlq")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_so4mo")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_hs7j1")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_b1h1g")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_4gmip")
+icon = ExtResource("4_nki3b")
+
+[node name="jopronisBattle1" type="Button" parent="jopronis" unique_id=490578218]
+material = SubResource("ShaderMaterial_lces6")
+layout_mode = 0
+offset_left = 110.0
+offset_top = 335.0
+offset_right = 134.0
+offset_bottom = 359.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_j2u2x")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_25850")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_js50d")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_uovrm")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_1gemi")
+icon = ExtResource("6_tkreh")
+
+[node name="sportsylvania" type="Control" parent="." unique_id=404894521]
+visible = false
+anchors_preset = 0
+
+[node name="sportsylvaniaMap" type="TextureRect" parent="sportsylvania" unique_id=542621572]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 520.0
+offset_bottom = 940.0
+texture = ExtResource("8_mqebe")
+
+[node name="sportsylvaniaStore1" type="Button" parent="sportsylvania" unique_id=742070120]
+material = SubResource("ShaderMaterial_j2u2x")
+layout_mode = 0
+offset_left = 232.0
+offset_top = 623.0
+offset_right = 256.0
+offset_bottom = 647.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_nwnlq")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_so4mo")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_hs7j1")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_b1h1g")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_4gmip")
+icon = ExtResource("4_nki3b")
+
+[node name="sportsylvaniaStore2" type="Button" parent="sportsylvania" unique_id=1184094241]
+material = SubResource("ShaderMaterial_j2u2x")
+layout_mode = 0
+offset_left = 360.0
+offset_top = 476.0
+offset_right = 384.0
+offset_bottom = 500.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_nwnlq")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_so4mo")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_hs7j1")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_b1h1g")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_4gmip")
+icon = ExtResource("4_nki3b")
+
+[node name="sportsylvaniaBattle1" type="Button" parent="sportsylvania" unique_id=689036388]
+material = SubResource("ShaderMaterial_lces6")
+layout_mode = 0
+offset_left = 98.0
+offset_top = 459.0
+offset_right = 122.0
+offset_bottom = 483.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_j2u2x")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_25850")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_js50d")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_uovrm")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_1gemi")
+icon = ExtResource("6_tkreh")
+
+[node name="greeb" type="Control" parent="." unique_id=1093817952]
+visible = false
+anchors_preset = 0
+
+[node name="greebMap" type="TextureRect" parent="greeb" unique_id=1722483731]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 520.0
+offset_bottom = 940.0
+texture = ExtResource("9_kjw1v")
+
+[node name="greebStore1" type="Button" parent="greeb" unique_id=1976959001]
+material = SubResource("ShaderMaterial_j2u2x")
+layout_mode = 0
+offset_left = 252.0
+offset_top = 531.0
+offset_right = 276.0
+offset_bottom = 555.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_nwnlq")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_so4mo")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_hs7j1")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_b1h1g")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_4gmip")
+icon = ExtResource("4_nki3b")
+
+[node name="greebStore2" type="Button" parent="greeb" unique_id=1198269372]
+material = SubResource("ShaderMaterial_j2u2x")
+layout_mode = 0
+offset_left = 465.0
+offset_top = 372.0
+offset_right = 489.0
+offset_bottom = 396.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_nwnlq")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_so4mo")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_hs7j1")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_b1h1g")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_4gmip")
+icon = ExtResource("4_nki3b")
+
+[node name="greebBattle1" type="Button" parent="greeb" unique_id=1415346227]
+material = SubResource("ShaderMaterial_lces6")
+layout_mode = 0
+offset_left = 113.0
+offset_top = 223.0
+offset_right = 137.0
+offset_bottom = 247.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_j2u2x")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_25850")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_js50d")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_uovrm")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_1gemi")
+icon = ExtResource("6_tkreh")
+
+[node name="tartansburg" type="Control" parent="." unique_id=1220078689]
+visible = false
+anchors_preset = 0
+
+[node name="tartansburgMap" type="TextureRect" parent="tartansburg" unique_id=1618188588]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 520.0
+offset_bottom = 940.0
+texture = ExtResource("10_gttat")
+
+[node name="tartansburgStore1" type="Button" parent="tartansburg" unique_id=570954750]
+material = SubResource("ShaderMaterial_j2u2x")
+layout_mode = 0
+offset_left = 387.0
+offset_top = 414.0
+offset_right = 411.0
+offset_bottom = 438.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_nwnlq")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_so4mo")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_hs7j1")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_b1h1g")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_4gmip")
+icon = ExtResource("4_nki3b")
+
+[node name="tartansburgBattle1" type="Button" parent="tartansburg" unique_id=717780768]
+material = SubResource("ShaderMaterial_lces6")
+layout_mode = 0
+offset_left = 109.0
+offset_top = 691.0
+offset_right = 133.0
+offset_bottom = 715.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_j2u2x")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_25850")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_js50d")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_uovrm")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_1gemi")
+icon = ExtResource("11_civ0g")
+
+[node name="marbul" type="Control" parent="." unique_id=495147826]
+visible = false
+anchors_preset = 0
+
+[node name="marbulMap" type="TextureRect" parent="marbul" unique_id=84325506]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 520.0
+offset_bottom = 940.0
+texture = ExtResource("12_gttat")
+
+[node name="marbulStore1" type="Button" parent="marbul" unique_id=362200397]
+material = SubResource("ShaderMaterial_j2u2x")
+layout_mode = 0
+offset_left = 433.0
+offset_top = 377.0
+offset_right = 457.0
+offset_bottom = 401.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_nwnlq")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_so4mo")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_hs7j1")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_b1h1g")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_4gmip")
+icon = ExtResource("4_nki3b")
+
+[node name="marbulBattle1" type="Button" parent="marbul" unique_id=737906493]
+material = SubResource("ShaderMaterial_lces6")
+layout_mode = 0
+offset_left = 177.0
+offset_top = 718.0
+offset_right = 201.0
+offset_bottom = 742.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_j2u2x")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_25850")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_js50d")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_uovrm")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_1gemi")
+icon = ExtResource("11_civ0g")
+
+[node name="splem" type="Control" parent="." unique_id=782129352]
+visible = false
+anchors_preset = 0
+
+[node name="splemMap" type="TextureRect" parent="splem" unique_id=1141257744]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 520.0
+offset_bottom = 940.0
+texture = ExtResource("13_civ0g")
+
+[node name="splemStore1" type="Button" parent="splem" unique_id=314608776]
+material = SubResource("ShaderMaterial_j2u2x")
+layout_mode = 0
+offset_left = 133.0
+offset_top = 490.0
+offset_right = 157.0
+offset_bottom = 514.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_nwnlq")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_so4mo")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_hs7j1")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_b1h1g")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_4gmip")
+icon = ExtResource("4_nki3b")
+
+[node name="splemBattle1" type="Button" parent="splem" unique_id=1588182273]
+material = SubResource("ShaderMaterial_lces6")
+layout_mode = 0
+offset_left = 405.0
+offset_top = 571.0
+offset_right = 429.0
+offset_bottom = 595.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_j2u2x")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_25850")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_js50d")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_uovrm")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_1gemi")
+icon = ExtResource("11_civ0g")
+
+[node name="fourtsyltonia" type="Control" parent="." unique_id=2061128539]
+visible = false
+anchors_preset = 0
+
+[node name="fourtsyltoniaMap" type="TextureRect" parent="fourtsyltonia" unique_id=1610590905]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 520.0
+offset_bottom = 940.0
+texture = ExtResource("14_civ0g")
+
+[node name="fourtsyltoniaStore1" type="Button" parent="fourtsyltonia" unique_id=1890911977]
+material = SubResource("ShaderMaterial_j2u2x")
+layout_mode = 0
+offset_left = 364.0
+offset_top = 481.0
+offset_right = 388.0
+offset_bottom = 505.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_nwnlq")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_so4mo")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_hs7j1")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_b1h1g")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_4gmip")
+icon = ExtResource("4_nki3b")
+
+[node name="fourtsyltoniaStore2" type="Button" parent="fourtsyltonia" unique_id=845448371]
+material = SubResource("ShaderMaterial_j2u2x")
+layout_mode = 0
+offset_left = 412.0
+offset_top = 248.0
+offset_right = 436.0
+offset_bottom = 272.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_nwnlq")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_so4mo")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_hs7j1")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_b1h1g")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_4gmip")
+icon = ExtResource("4_nki3b")
+
+[node name="fourtsyltoniaBattle1" type="Button" parent="fourtsyltonia" unique_id=1370226659]
+material = SubResource("ShaderMaterial_lces6")
+layout_mode = 0
+offset_left = 94.0
+offset_top = 216.0
+offset_right = 118.0
+offset_bottom = 240.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_j2u2x")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_25850")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_js50d")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_uovrm")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_1gemi")
+icon = ExtResource("15_ypel8")
+
+[node name="fourtsyltoniaBattle2" type="Button" parent="fourtsyltonia" unique_id=295116069]
+material = SubResource("ShaderMaterial_lces6")
+layout_mode = 0
+offset_left = 52.0
+offset_top = 789.0
+offset_right = 76.0
+offset_bottom = 813.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_j2u2x")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_25850")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_js50d")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_uovrm")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_1gemi")
+icon = ExtResource("6_tkreh")
+
+[node name="furpin" type="Control" parent="." unique_id=138794270]
+visible = false
+anchors_preset = 0
+
+[node name="furpinMap" type="TextureRect" parent="furpin" unique_id=32391194]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 520.0
+offset_bottom = 940.0
+texture = ExtResource("15_2k44d")
+
+[node name="furpinStore1" type="Button" parent="furpin" unique_id=705199544]
+material = SubResource("ShaderMaterial_j2u2x")
+layout_mode = 0
+offset_left = 255.0
+offset_top = 644.0
+offset_right = 279.0
+offset_bottom = 668.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_nwnlq")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_so4mo")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_hs7j1")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_b1h1g")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_4gmip")
+icon = ExtResource("4_nki3b")
+
+[node name="furpinStore2" type="Button" parent="furpin" unique_id=1239705259]
+material = SubResource("ShaderMaterial_j2u2x")
+layout_mode = 0
+offset_left = 259.0
+offset_top = 557.0
+offset_right = 283.0
+offset_bottom = 581.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_nwnlq")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_so4mo")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_hs7j1")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_b1h1g")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_4gmip")
+icon = ExtResource("4_nki3b")
+
+[node name="furpinBattle1" type="Button" parent="furpin" unique_id=388281369]
+material = SubResource("ShaderMaterial_lces6")
+layout_mode = 0
+offset_left = 400.0
+offset_top = 373.0
+offset_right = 424.0
+offset_bottom = 397.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_j2u2x")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_25850")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_js50d")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_uovrm")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_1gemi")
+icon = ExtResource("15_ypel8")
+
+[node name="furpinBattle2" type="Button" parent="furpin" unique_id=2061119379]
+material = SubResource("ShaderMaterial_lces6")
+layout_mode = 0
+offset_left = 237.0
+offset_top = 596.0
+offset_right = 261.0
+offset_bottom = 620.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_j2u2x")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_25850")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_js50d")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_uovrm")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_1gemi")
+icon = ExtResource("6_tkreh")
+
+[node name="speddy" type="Control" parent="." unique_id=789834553]
+visible = false
+anchors_preset = 0
+
+[node name="speddyMap" type="TextureRect" parent="speddy" unique_id=1531477744]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 520.0
+offset_bottom = 940.0
+texture = ExtResource("16_j4vhh")
+
+[node name="speddyStore1" type="Button" parent="speddy" unique_id=90509104]
+material = SubResource("ShaderMaterial_j2u2x")
+layout_mode = 0
+offset_left = 101.0
+offset_top = 357.0
+offset_right = 125.0
+offset_bottom = 381.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_nwnlq")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_so4mo")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_hs7j1")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_b1h1g")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_4gmip")
+icon = ExtResource("4_nki3b")
+
+[node name="speddyStore2" type="Button" parent="speddy" unique_id=518256196]
+material = SubResource("ShaderMaterial_j2u2x")
+layout_mode = 0
+offset_left = 396.0
+offset_top = 473.0
+offset_right = 420.0
+offset_bottom = 497.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_nwnlq")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_so4mo")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_hs7j1")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_b1h1g")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_4gmip")
+icon = ExtResource("4_nki3b")
+
+[node name="speddyBattle1" type="Button" parent="speddy" unique_id=1114724772]
+material = SubResource("ShaderMaterial_lces6")
+layout_mode = 0
+offset_left = 377.0
+offset_top = 373.0
+offset_right = 401.0
+offset_bottom = 397.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_j2u2x")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_25850")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_js50d")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_uovrm")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_1gemi")
+icon = ExtResource("15_ypel8")
+
+[node name="speddyBattle2" type="Button" parent="speddy" unique_id=713006944]
+material = SubResource("ShaderMaterial_lces6")
+layout_mode = 0
+offset_left = 157.0
+offset_top = 597.0
+offset_right = 181.0
+offset_bottom = 621.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_j2u2x")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_25850")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_js50d")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_uovrm")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_1gemi")
+icon = ExtResource("6_tkreh")
+
+[node name="ourvette" type="Control" parent="." unique_id=1918451239]
+visible = false
+anchors_preset = 0
+
+[node name="ourvetteMap" type="TextureRect" parent="ourvette" unique_id=761446567]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 520.0
+offset_bottom = 940.0
+texture = ExtResource("17_2k44d")
+
+[node name="ourvetteStore1" type="Button" parent="ourvette" unique_id=1658234079]
+material = SubResource("ShaderMaterial_j4vhh")
+layout_mode = 0
+offset_left = 207.0
+offset_top = 243.0
+offset_right = 231.0
+offset_bottom = 267.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_yqyj6")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_ajova")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_tsyqs")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_0rrug")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_lxbdl")
+icon = ExtResource("4_nki3b")
+
+[node name="ourvetteStore2" type="Button" parent="ourvette" unique_id=1948038197]
+material = SubResource("ShaderMaterial_j4vhh")
+layout_mode = 0
+offset_left = 311.0
+offset_top = 673.0
+offset_right = 335.0
+offset_bottom = 697.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_yqyj6")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_ajova")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_tsyqs")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_0rrug")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_lxbdl")
+icon = ExtResource("4_nki3b")
+
+[node name="ourvetteBattle1" type="Button" parent="ourvette" unique_id=1280825]
+material = SubResource("ShaderMaterial_ypel8")
+layout_mode = 0
+offset_left = 373.0
+offset_top = 398.0
+offset_right = 397.0
+offset_bottom = 422.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_x0j2p")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_4wtpc")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_jthkt")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_45bq5")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_4wb35")
+icon = ExtResource("15_ypel8")
+
+[node name="ourvetteBattle2" type="Button" parent="ourvette" unique_id=244096968]
+material = SubResource("ShaderMaterial_ypel8")
+layout_mode = 0
+offset_left = 294.0
+offset_top = 634.0
+offset_right = 318.0
+offset_bottom = 658.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_x0j2p")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_4wtpc")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_jthkt")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_45bq5")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_4wb35")
+icon = ExtResource("6_tkreh")
+
+[node name="burgle" type="Control" parent="." unique_id=1699406421]
+visible = false
+anchors_preset = 0
+
+[node name="burgleMap" type="TextureRect" parent="burgle" unique_id=636920745]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 520.0
+offset_bottom = 940.0
+texture = ExtResource("18_0rrug")
+
+[node name="burgleStore1" type="Button" parent="burgle" unique_id=1125920272]
+material = SubResource("ShaderMaterial_j4vhh")
+layout_mode = 0
+offset_left = 92.0
+offset_top = 648.0
+offset_right = 116.0
+offset_bottom = 672.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_yqyj6")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_ajova")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_tsyqs")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_0rrug")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_lxbdl")
+icon = ExtResource("4_nki3b")
+
+[node name="burgleStore2" type="Button" parent="burgle" unique_id=562212058]
+material = SubResource("ShaderMaterial_j4vhh")
+layout_mode = 0
+offset_left = 422.0
+offset_top = 195.0
+offset_right = 446.0
+offset_bottom = 219.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_yqyj6")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_ajova")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_tsyqs")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_0rrug")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_lxbdl")
+icon = ExtResource("4_nki3b")
+
+[node name="burgleBattle1" type="Button" parent="burgle" unique_id=507932828]
+material = SubResource("ShaderMaterial_ypel8")
+layout_mode = 0
+offset_left = 196.0
+offset_top = 496.0
+offset_right = 220.0
+offset_bottom = 520.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_x0j2p")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_4wtpc")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_jthkt")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_45bq5")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_4wb35")
+icon = ExtResource("15_ypel8")
+
+[node name="burgleBattle2" type="Button" parent="burgle" unique_id=12279242]
+material = SubResource("ShaderMaterial_ypel8")
+layout_mode = 0
+offset_left = 171.0
+offset_top = 537.0
+offset_right = 195.0
+offset_bottom = 561.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_x0j2p")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_4wtpc")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_jthkt")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_45bq5")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_4wb35")
+icon = ExtResource("6_tkreh")
+
+[node name="indigit" type="Control" parent="." unique_id=1523881431]
+visible = false
+anchors_preset = 0
+
+[node name="indigitMap" type="TextureRect" parent="indigit" unique_id=2127794464]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 520.0
+offset_bottom = 940.0
+texture = ExtResource("19_lxbdl")
+
+[node name="indigitStore1" type="Button" parent="indigit" unique_id=1910254799]
+material = SubResource("ShaderMaterial_j4vhh")
+layout_mode = 0
+offset_left = 129.0
+offset_top = 714.0
+offset_right = 153.0
+offset_bottom = 738.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_yqyj6")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_ajova")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_tsyqs")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_0rrug")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_lxbdl")
+icon = ExtResource("4_nki3b")
+
+[node name="indigitStore2" type="Button" parent="indigit" unique_id=2049258339]
+material = SubResource("ShaderMaterial_j4vhh")
+layout_mode = 0
+offset_left = 345.0
+offset_top = 418.0
+offset_right = 369.0
+offset_bottom = 442.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_yqyj6")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_ajova")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_tsyqs")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_0rrug")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_lxbdl")
+icon = ExtResource("4_nki3b")
+
+[node name="indigitBattle1" type="Button" parent="indigit" unique_id=1407915155]
+material = SubResource("ShaderMaterial_ypel8")
+layout_mode = 0
+offset_left = 35.0
+offset_top = 427.0
+offset_right = 59.0
+offset_bottom = 451.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_x0j2p")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_4wtpc")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_jthkt")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_45bq5")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_4wb35")
+icon = ExtResource("15_ypel8")
+
+[node name="indigitBattle2" type="Button" parent="indigit" unique_id=2034920318]
+material = SubResource("ShaderMaterial_ypel8")
+layout_mode = 0
+offset_left = 372.0
+offset_top = 724.0
+offset_right = 396.0
+offset_bottom = 748.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_x0j2p")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_4wtpc")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_jthkt")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_45bq5")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_4wb35")
+icon = ExtResource("6_tkreh")
+
+[node name="kevvers" type="Control" parent="." unique_id=1764262960]
+visible = false
+anchors_preset = 0
+
+[node name="kevversMap" type="TextureRect" parent="kevvers" unique_id=281658676]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 520.0
+offset_bottom = 940.0
+texture = ExtResource("20_ypel8")
+
+[node name="kevversStore1" type="Button" parent="kevvers" unique_id=1716586121]
+material = SubResource("ShaderMaterial_j4vhh")
+layout_mode = 0
+offset_left = 257.0
+offset_top = 324.0
+offset_right = 281.0
+offset_bottom = 348.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_yqyj6")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_ajova")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_tsyqs")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_0rrug")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_lxbdl")
+icon = ExtResource("4_nki3b")
+
+[node name="kevversStore2" type="Button" parent="kevvers" unique_id=127110746]
+material = SubResource("ShaderMaterial_j4vhh")
+layout_mode = 0
+offset_left = 345.0
+offset_top = 418.0
+offset_right = 369.0
+offset_bottom = 442.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_yqyj6")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_ajova")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_tsyqs")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_0rrug")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_lxbdl")
+icon = ExtResource("4_nki3b")
+
+[node name="kevversStore3" type="Button" parent="kevvers" unique_id=278300117]
+material = SubResource("ShaderMaterial_j4vhh")
+layout_mode = 0
+offset_left = 418.0
+offset_top = 425.0
+offset_right = 442.0
+offset_bottom = 449.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_yqyj6")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_ajova")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_tsyqs")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_0rrug")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_lxbdl")
+icon = ExtResource("4_nki3b")
+
+[node name="kevversBattle1" type="Button" parent="kevvers" unique_id=1453886697]
+material = SubResource("ShaderMaterial_ypel8")
+layout_mode = 0
+offset_left = 135.0
+offset_top = 219.0
+offset_right = 159.0
+offset_bottom = 243.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_x0j2p")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_4wtpc")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_jthkt")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_45bq5")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_4wb35")
+icon = ExtResource("6_tkreh")
+
+[node name="yubble" type="Control" parent="." unique_id=1367463089]
+visible = false
+anchors_preset = 0
+
+[node name="yubbleMap" type="TextureRect" parent="yubble" unique_id=1422651945]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 520.0
+offset_bottom = 940.0
+texture = ExtResource("21_x0j2p")
+
+[node name="yubbleStore1" type="Button" parent="yubble" unique_id=907088800]
+material = SubResource("ShaderMaterial_j4vhh")
+layout_mode = 0
+offset_left = 234.0
+offset_top = 805.0
+offset_right = 258.0
+offset_bottom = 829.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_yqyj6")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_ajova")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_tsyqs")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_0rrug")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_lxbdl")
+icon = ExtResource("4_nki3b")
+
+[node name="yubbleStore2" type="Button" parent="yubble" unique_id=1852212066]
+material = SubResource("ShaderMaterial_j4vhh")
+layout_mode = 0
+offset_left = 140.0
+offset_top = 217.0
+offset_right = 164.0
+offset_bottom = 241.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_yqyj6")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_ajova")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_tsyqs")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_0rrug")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_lxbdl")
+icon = ExtResource("4_nki3b")
+
+[node name="yubbleStore3" type="Button" parent="yubble" unique_id=1852224158]
+material = SubResource("ShaderMaterial_j4vhh")
+layout_mode = 0
+offset_left = 250.0
+offset_top = 409.0
+offset_right = 274.0
+offset_bottom = 433.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_yqyj6")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_ajova")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_tsyqs")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_0rrug")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_lxbdl")
+icon = ExtResource("4_nki3b")
+
+[node name="yubbleBattle1" type="Button" parent="yubble" unique_id=539678101]
+material = SubResource("ShaderMaterial_ypel8")
+layout_mode = 0
+offset_left = 56.0
+offset_top = 416.0
+offset_right = 80.0
+offset_bottom = 440.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_x0j2p")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_4wtpc")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_jthkt")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_45bq5")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_4wb35")
+icon = ExtResource("6_tkreh")
+
+[node name="premature" type="Control" parent="." unique_id=1965522683]
+visible = false
+anchors_preset = 0
+
+[node name="prematureMap" type="TextureRect" parent="premature" unique_id=1076761991]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 520.0
+offset_bottom = 940.0
+texture = ExtResource("22_4wtpc")
+
+[node name="prematureBattle1" type="Button" parent="premature" unique_id=585795392]
+material = SubResource("ShaderMaterial_ypel8")
+layout_mode = 0
+offset_left = 302.0
+offset_top = 504.0
+offset_right = 326.0
+offset_bottom = 528.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_x0j2p")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_4wtpc")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_jthkt")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_45bq5")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_4wb35")
+icon = ExtResource("11_civ0g")
+
+[node name="continueButton" type="Button" parent="." unique_id=235592301]
+visible = false
+layout_mode = 0
+offset_left = 180.0
+offset_top = 850.0
+offset_right = 360.0
+offset_bottom = 906.0
+theme_override_fonts/font = ExtResource("3_lxbdl")
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxFlat_0rrug")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_lxbdl")
+theme_override_styles/hover = SubResource("StyleBoxFlat_pk548")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_lanau")
+theme_override_styles/focus = SubResource("StyleBoxFlat_vevtq")
+text = "Continue"
+
+[connection signal="pressed" from="bathburg/bathburgStore1" to="." method="store_chosen" binds= [NodePath("bathburg/bathburgStore1")]]
+[connection signal="pressed" from="bathburg/bathburgBattle1" to="." method="battle_chosen" binds= [NodePath("bathburg/bathburgBattle1")]]
+[connection signal="pressed" from="jopronis/jopronisStore1" to="." method="store_chosen" binds= [NodePath("jopronis/jopronisStore1")]]
+[connection signal="pressed" from="jopronis/jopronisBattle1" to="." method="battle_chosen" binds= [NodePath("jopronis/jopronisBattle1")]]
+[connection signal="pressed" from="sportsylvania/sportsylvaniaStore1" to="." method="store_chosen" binds= [NodePath("sportsylvania/sportsylvaniaStore1")]]
+[connection signal="pressed" from="sportsylvania/sportsylvaniaStore2" to="." method="store_chosen" binds= [NodePath("sportsylvania/sportsylvaniaStore2")]]
+[connection signal="pressed" from="sportsylvania/sportsylvaniaBattle1" to="." method="battle_chosen" binds= [NodePath("sportsylvania/sportsylvaniaBattle1")]]
+[connection signal="pressed" from="greeb/greebStore1" to="." method="store_chosen" binds= [NodePath("greeb/greebStore1")]]
+[connection signal="pressed" from="greeb/greebStore2" to="." method="store_chosen" binds= [NodePath("greeb/greebStore2")]]
+[connection signal="pressed" from="greeb/greebBattle1" to="." method="battle_chosen" binds= [NodePath("greeb/greebBattle1")]]
+[connection signal="pressed" from="tartansburg/tartansburgStore1" to="." method="store_chosen" binds= [NodePath("tartansburg/tartansburgStore1")]]
+[connection signal="pressed" from="tartansburg/tartansburgBattle1" to="." method="battle_chosen" binds= [NodePath("tartansburg/tartansburgBattle1")]]
+[connection signal="pressed" from="marbul/marbulStore1" to="." method="store_chosen" binds= [NodePath("marbul/marbulStore1")]]
+[connection signal="pressed" from="marbul/marbulBattle1" to="." method="battle_chosen" binds= [NodePath("marbul/marbulBattle1")]]
+[connection signal="pressed" from="splem/splemStore1" to="." method="store_chosen" binds= [NodePath("splem/splemStore1")]]
+[connection signal="pressed" from="splem/splemBattle1" to="." method="battle_chosen" binds= [NodePath("splem/splemBattle1")]]
+[connection signal="pressed" from="fourtsyltonia/fourtsyltoniaStore1" to="." method="store_chosen" binds= [NodePath("fourtsyltonia/fourtsyltoniaStore1")]]
+[connection signal="pressed" from="fourtsyltonia/fourtsyltoniaStore2" to="." method="store_chosen" binds= [NodePath("fourtsyltonia/fourtsyltoniaStore2")]]
+[connection signal="pressed" from="fourtsyltonia/fourtsyltoniaBattle1" to="." method="battle_chosen" binds= [NodePath("fourtsyltonia/fourtsyltoniaBattle1")]]
+[connection signal="pressed" from="fourtsyltonia/fourtsyltoniaBattle2" to="." method="battle_chosen" binds= [NodePath("fourtsyltonia/fourtsyltoniaBattle2")]]
+[connection signal="pressed" from="furpin/furpinStore1" to="." method="store_chosen" binds= [NodePath("furpin/furpinStore1")]]
+[connection signal="pressed" from="furpin/furpinStore2" to="." method="store_chosen" binds= [NodePath("furpin/furpinStore2")]]
+[connection signal="pressed" from="furpin/furpinBattle1" to="." method="battle_chosen" binds= [NodePath("furpin/furpinBattle1")]]
+[connection signal="pressed" from="furpin/furpinBattle2" to="." method="battle_chosen" binds= [NodePath("furpin/furpinBattle2")]]
+[connection signal="pressed" from="speddy/speddyStore1" to="." method="store_chosen" binds= [NodePath("speddy/speddyStore1")]]
+[connection signal="pressed" from="speddy/speddyStore2" to="." method="store_chosen" binds= [NodePath("speddy/speddyStore2")]]
+[connection signal="pressed" from="speddy/speddyBattle1" to="." method="battle_chosen" binds= [NodePath("speddy/speddyBattle1")]]
+[connection signal="pressed" from="speddy/speddyBattle2" to="." method="battle_chosen" binds= [NodePath("speddy/speddyBattle2")]]
+[connection signal="pressed" from="ourvette/ourvetteStore1" to="." method="store_chosen" binds= [NodePath("ourvette/ourvetteStore1")]]
+[connection signal="pressed" from="ourvette/ourvetteStore2" to="." method="store_chosen" binds= [NodePath("ourvette/ourvetteStore2")]]
+[connection signal="pressed" from="ourvette/ourvetteBattle1" to="." method="battle_chosen" binds= [NodePath("ourvette/ourvetteBattle1")]]
+[connection signal="pressed" from="ourvette/ourvetteBattle2" to="." method="battle_chosen" binds= [NodePath("ourvette/ourvetteBattle2")]]
+[connection signal="pressed" from="burgle/burgleStore1" to="." method="store_chosen" binds= [NodePath("burgle/burgleStore1")]]
+[connection signal="pressed" from="burgle/burgleStore2" to="." method="store_chosen" binds= [NodePath("burgle/burgleStore2")]]
+[connection signal="pressed" from="burgle/burgleBattle1" to="." method="battle_chosen" binds= [NodePath("burgle/burgleBattle1")]]
+[connection signal="pressed" from="burgle/burgleBattle2" to="." method="battle_chosen" binds= [NodePath("burgle/burgleBattle2")]]
+[connection signal="pressed" from="indigit/indigitStore1" to="." method="store_chosen" binds= [NodePath("indigit/indigitStore1")]]
+[connection signal="pressed" from="indigit/indigitStore2" to="." method="store_chosen" binds= [NodePath("indigit/indigitStore2")]]
+[connection signal="pressed" from="indigit/indigitBattle1" to="." method="battle_chosen" binds= [NodePath("indigit/indigitBattle1")]]
+[connection signal="pressed" from="indigit/indigitBattle2" to="." method="battle_chosen" binds= [NodePath("indigit/indigitBattle2")]]
+[connection signal="pressed" from="kevvers/kevversStore1" to="." method="store_chosen" binds= [NodePath("kevvers/kevversStore1")]]
+[connection signal="pressed" from="kevvers/kevversStore2" to="." method="store_chosen" binds= [NodePath("kevvers/kevversStore2")]]
+[connection signal="pressed" from="kevvers/kevversStore3" to="." method="store_chosen" binds= [NodePath("kevvers/kevversStore3")]]
+[connection signal="pressed" from="kevvers/kevversBattle1" to="." method="battle_chosen" binds= [NodePath("kevvers/kevversBattle1")]]
+[connection signal="pressed" from="yubble/yubbleStore1" to="." method="store_chosen" binds= [NodePath("yubble/yubbleStore1")]]
+[connection signal="pressed" from="yubble/yubbleStore2" to="." method="store_chosen" binds= [NodePath("yubble/yubbleStore2")]]
+[connection signal="pressed" from="yubble/yubbleStore3" to="." method="store_chosen" binds= [NodePath("yubble/yubbleStore3")]]
+[connection signal="pressed" from="yubble/yubbleBattle1" to="." method="battle_chosen" binds= [NodePath("yubble/yubbleBattle1")]]
+[connection signal="pressed" from="premature/prematureBattle1" to="." method="battle_chosen" binds= [NodePath("premature/prematureBattle1")]]
+[connection signal="pressed" from="continueButton" to="." method="_on_continue_button_pressed"]

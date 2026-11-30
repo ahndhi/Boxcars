@@ -45,9 +45,9 @@ func dice_entered(emitter):
 	var diceStats : String = ""
 	var diceStats2 : String = ""
 	for i in 3:
-		diceStats += str(emitter.faces[i]) + " / " + str(snapped(emitter.weights[i],0.1) * 100) + "%\n"
+		diceStats += str(emitter.faces[i]) + " / " + str(snapped(emitter.weights[i],0.01) * 100) + "%\n"
 	for i in range(3,6):
-		diceStats2 += str(emitter.faces[i]) + " / " + str(snapped(emitter.weights[i],0.1) * 100) + "%\n"
+		diceStats2 += str(emitter.faces[i]) + " / " + str(snapped(emitter.weights[i],0.01) * 100) + "%\n"
 	$StatsLabel.text = diceStats
 	$StatsLabel2.text = diceStats2
 
@@ -58,7 +58,7 @@ func dice_exited():
 
 
 func face_entered(emitter):
-	$FaceStats.text = str(snapped(emitter.weights[0], 0.1) * 100)
+	$FaceStats.text = str(snapped(emitter.weights[0], 0.01) * 100)
 
 
 func face_exited():
@@ -71,6 +71,8 @@ func face_selected(emitter):
 		dice.select_hilight_off()
 	if curMove.has("adjust_odds"):
 		curDice.weights[faceIndex] += curMove.adjust_odds
+		if curDice.weights[faceIndex] < 0.0:
+			curDice.weights[faceIndex] = 0.0
 		selectedFace.weights[0] = curDice.weights[faceIndex]
 		face_entered(selectedFace)
 		for face in activeFaces:

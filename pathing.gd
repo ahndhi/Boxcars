@@ -1,14 +1,29 @@
 extends Control
 var visiblePaths : Array = []
 
+#var dumdum = 0
+#var dumCtr = 1
+
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	pass # Replace with function body.
+	pass
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
 	pass
+	#dumdum += 1
+	#if dumdum == 100:
+		#dumdum = 0
+		#var curPath = get_node("TextureRect" + str(dumCtr))
+		#curPath.visible = true
+		#dumCtr += 1
+		#if dumCtr >= 23:
+			#dumCtr = 1
+			#for i in 22:
+				#var curPath2 = get_node("TextureRect" + str(i+1))
+				#curPath2.visible = false
 
 func show_choices(curStop : int):
 	if curStop == 1:
@@ -16,18 +31,18 @@ func show_choices(curStop : int):
 		$TextureRect1.visible = true
 		$TextureRect2.use_parent_material = false
 		$TextureRect2.visible = true
-	if curStop == 2:
+	if curStop == 3:
 		$TextureRect3.use_parent_material = false
 		$TextureRect3.visible = true
-	if curStop == 3:
+	if curStop == 2:
 		$TextureRect4.use_parent_material = false
 		$TextureRect4.visible = true
-	if curStop == 4:
+	if curStop == 5:
 		$TextureRect5.use_parent_material = false
 		$TextureRect5.visible = true
 		$TextureRect6.use_parent_material = false
 		$TextureRect6.visible = true
-	if curStop == 5:
+	if curStop == 4:
 		$TextureRect7.use_parent_material = false
 		$TextureRect7.visible = true
 		$TextureRect8.use_parent_material = false

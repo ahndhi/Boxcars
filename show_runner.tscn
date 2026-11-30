@@ -4,7 +4,10 @@
 [ext_resource type="PackedScene" uid="uid://cletd4vq3car5" path="res://main_slotstyle.tscn" id="2_x3k4g"]
 [ext_resource type="PackedScene" uid="uid://dspll7pmkyubt" path="res://farkle_menu.tscn" id="3_hs8dd"]
 [ext_resource type="PackedScene" uid="uid://cfnkm5waymich" path="res://win_menu.tscn" id="4_1jcyn"]
+[ext_resource type="PackedScene" uid="uid://nmrbce78mgyx" path="res://pre_battle.tscn" id="5_rd534"]
 [ext_resource type="PackedScene" uid="uid://b01kcxok60k5f" path="res://store.tscn" id="5_xq4d8"]
+[ext_resource type="PackedScene" uid="uid://dtvhvx0uvmix5" path="res://travel.tscn" id="6_xq4d8"]
+[ext_resource type="PackedScene" uid="uid://ci168ca6u72tb" path="res://town.tscn" id="7_symol"]
 
 [node name="ShowRunner" type="Node" unique_id=1232903433]
 script = ExtResource("1_uwvbc")
@@ -17,7 +20,16 @@ visible = false
 [node name="WinMenu" parent="." unique_id=234038512 instance=ExtResource("4_1jcyn")]
 visible = false
 
+[node name="PreBattle" parent="." unique_id=213721648 instance=ExtResource("5_rd534")]
+visible = false
+
 [node name="store" parent="." unique_id=1758975099 instance=ExtResource("5_xq4d8")]
+visible = false
+
+[node name="Travel" parent="." unique_id=1047855533 instance=ExtResource("6_xq4d8")]
+visible = false
+
+[node name="Town" parent="." unique_id=1426322826 instance=ExtResource("7_symol")]
 visible = false
 
 [connection signal="farkled" from="main-slotstyle" to="." method="_on_mainslotstyle_farkled"]
@@ -28,3 +40,7 @@ visible = false
 [connection signal="winContinue" from="WinMenu" to="." method="_on_win_menu_win_continue"]
 [connection signal="itemBought" from="store" to="." method="_on_store_item_bought"]
 [connection signal="storeContinue" from="store" to="." method="_on_store_store_continue"]
+[connection signal="location_update" from="Travel" to="." method="_on_travel_location_update"]
+[connection signal="continue_to_map" from="Town" to="." method="_on_town_continue_to_map"]
+[connection signal="go_to_battle" from="Town" to="." method="_on_town_go_to_battle"]
+[connection signal="go_to_store" from="Town" to="." method="_on_town_go_to_store"]

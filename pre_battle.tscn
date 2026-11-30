@@ -1,0 +1,85 @@
+[gd_scene format=3 uid="uid://nmrbce78mgyx"]
+
+[ext_resource type="Script" uid="uid://bsvp50mvx84m8" path="res://pre_battle.gd" id="1_7n0ed"]
+[ext_resource type="FontFile" uid="uid://bne4s34eh2v67" path="res://fonts/PaletteMosaic-Regular.ttf" id="2_hipj8"]
+[ext_resource type="FontFile" uid="uid://crahv0xoteach" path="res://fonts/Mansalva-Regular.ttf" id="3_l0arl"]
+[ext_resource type="Texture2D" uid="uid://mfeddfg1u6k8" path="res://art/locations/liquorstore.png" id="4_qvpvi"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qq4rx"]
+bg_color = Color(0.15294118, 0.41568628, 0.48235294, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_color = Color(0, 0, 0, 0.27058825)
+shadow_size = 7
+
+[node name="PreBattle" type="Control" unique_id=213721648]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_7n0ed")
+
+[node name="Panel" type="Panel" parent="." unique_id=1145536848]
+layout_mode = 0
+offset_left = 66.0
+offset_top = 144.0
+offset_right = 474.0
+offset_bottom = 790.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_qq4rx")
+
+[node name="ContButton" type="Button" parent="." unique_id=1504481509]
+layout_mode = 0
+offset_left = 163.0
+offset_top = 676.0
+offset_right = 375.0
+offset_bottom = 768.0
+theme_override_fonts/font = ExtResource("2_hipj8")
+theme_override_font_sizes/font_size = 57
+text = "Go!"
+
+[node name="titleLabel" type="Label" parent="." unique_id=985356149]
+custom_minimum_size = Vector2(408, 96)
+layout_mode = 0
+offset_left = 66.0
+offset_top = 426.0
+offset_right = 474.0
+offset_bottom = 522.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/line_spacing = -10
+theme_override_fonts/font = ExtResource("2_hipj8")
+theme_override_font_sizes/font_size = 36
+text = "Behind the Liquor Store"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="descLabel" type="Label" parent="." unique_id=1154218923]
+custom_minimum_size = Vector2(408, 137)
+layout_mode = 0
+offset_left = 66.0
+offset_top = 522.0
+offset_right = 474.0
+offset_bottom = 647.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/line_spacing = -7
+theme_override_fonts/font = ExtResource("3_l0arl")
+theme_override_font_sizes/font_size = 24
+text = "It smells like stale beer and there are hundreds of empty mini bottles.
+100 to get on the board
+500 to win"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=2068441514]
+layout_mode = 0
+offset_left = 75.0
+offset_top = 155.0
+offset_right = 465.0
+offset_bottom = 425.0
+texture = ExtResource("4_qvpvi")
+expand_mode = 3
+
+[connection signal="pressed" from="ContButton" to="." method="_on_cont_button_pressed"]

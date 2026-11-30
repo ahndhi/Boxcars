@@ -18,7 +18,13 @@ func _process(_delta: float) -> void:
 func _on_mouse_entered() -> void:
 	$InfoPanel/TitleLabel.text = title
 	$InfoPanel/DescRichLabel.text = description
-	$InfoPanel.global_position = Vector2(90,300)
+	var upORdown : float = get_global_mouse_position().y
+	var infoPos : Vector2 = Vector2(0,0)
+	if upORdown <= 480:
+		infoPos = Vector2(70,upORdown + 80)
+	else:
+		infoPos = Vector2(70,upORdown - 350)
+	$InfoPanel.global_position = infoPos
 	$InfoPanel.visible = true
 
 
@@ -29,6 +35,9 @@ func _on_mouse_exited() -> void:
 
 func complete():
 	$InfoPanel/Completed.visible = true
+
+func uncomplete():
+	$InfoPanel/Completed.visible = false
 
 
 func _on_button_pressed() -> void:
