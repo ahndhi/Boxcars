@@ -38,6 +38,27 @@ var dumpsterPIC = preload("res://art/locations/dumpster.png")
 var thunderbirdPIC = preload("res://art/locations/thunderbird.png")
 var sloppyFloydPIC = preload("res://art/locations/sloppyfloyd.png")
 
+var placeDESC : Array = [
+	"It smells like stale beer and rat shit. Allegedly, the first kids who squatted here found the former owner's corpse.\n",
+	"No expired beer in this dumpster. Just a lot of empty minis.\n",
+	"It's practically an entertainment district back here.\n",
+	"The bulls here are blind, but the lake of whiskey is tapped at the source by VCs, and the lake of stew is just a swamp.\n",
+	"Best be kareful! The rides are always shedding knuts.\n",
+	"World's Finest Carp! Their patented canning slurry turns most of the bones to jelly!\n",
+	"Are you dying, or have you just been eating beets?\n",
+	"Lacey Bris goes on in 5.\n",
+	"Manage your expectations, citizen.\n",
+	"I seen 'em like 20 times this year, but \'08 was definitely the... Yo, you wanna suck off my tank, bro?\n",
+	"Misty's been working the lot since \'72. She could be described as a \"crucial piece of transnational transportation infrastructre.\"\n",
+	"The homebums on the western side have figured out how to charge their phones from a streetlight, and they'll die before they let some east side fuck learn their secrets.\n",
+	"Jesus isn't watching. Not because it's late, he just doesn't like Baptists.\n",
+	"Truants and vagrants love it so! There's even a couch.\n",
+	"Everything is simultaneously greasy and sticky. Don't ask for waffles unless you want to fist fight a 60-year-old waitress.\n",
+	"It's kind of a like an open-face bologna sandwich with ketchup.\n",
+	"AC don't work, and the health department says we can't let people in the pool anymore.\n",
+	"Stick around after dark to meet some nice young men!\n"
+]
+
 var usePlaces : Array
 
 # Called when the node enters the scene tree for the first time.
@@ -53,44 +74,63 @@ func show_stats(onBoard,toWin):
 	$".".visible = true
 	var thisPlace = usePlaces.pick_random()
 	usePlaces.erase(thisPlace)
+	var thisDesc = ""
 	if thisPlace == "Rat Holler":
 		$TextureRect.texture = ratHollerPIC
+		thisDesc = placeDESC[0]
 	if thisPlace == "Behind Lumple Liquors":
+		thisDesc = placeDESC[1]
 		$TextureRect.texture = liquorStorePIC
 	if thisPlace == "The Alley Behind Third":
+		thisDesc = placeDESC[2]
 		$TextureRect.texture = alleyPIC
 	if thisPlace == "ENBY Skunk Ape Depot":
+		thisDesc = placeDESC[3]
 		$TextureRect.texture = enbyPIC
 	if thisPlace == "Komissar Karl's Krazy Carnival":
+		thisDesc = placeDESC[4]
 		$TextureRect.texture = carnivalPIC
 	if thisPlace == "Jenny Haniver Cannery":
+		thisDesc = placeDESC[5]
 		$TextureRect.texture = canneryPIC
 	if thisPlace == "Pete's Beets":
+		thisDesc = placeDESC[6]
 		$TextureRect.texture = beetsPIC
 	if thisPlace == "Outside the Pink":
+		thisDesc = placeDESC[7]
 		$TextureRect.texture = thePinkPIC
 	if thisPlace == "Municipal Recreation Zone #2":
+		thisDesc = placeDESC[8]
 		$TextureRect.texture = municipalPIC
 	if thisPlace == "Uncle Pocano and His Noodle Wagon":
+		thisDesc = placeDESC[9]
 		$TextureRect.texture = jamBandPIC
 	if thisPlace == "Spebble's at Exit 82":
+		thisDesc = placeDESC[10]
 		$TextureRect.texture = truckStopPIC
 	if thisPlace == "Under Myrtle St. Bridge":
+		thisDesc = placeDESC[11]
 		$TextureRect.texture = underABridgePIC
 	if thisPlace == "First Baptist Playground, around Midnight":
+		thisDesc = placeDESC[12]
 		$TextureRect.texture = playgroundPIC
 	if thisPlace == "The Woods Behind Belk's":
+		thisDesc = placeDESC[13]
 		$TextureRect.texture = belkWoodsPIC
 	if thisPlace == "Pankkake Palace":
+		thisDesc = placeDESC[14]
 		$TextureRect.texture = dinerPIC
 	if thisPlace == "Toby's Iowa-style Pizza's Dumpster":
+		thisDesc = placeDESC[15]
 		$TextureRect.texture = dumpsterPIC
 	if thisPlace == "Thunderbird Inn, Room #185":
+		thisDesc = placeDESC[16]
 		$TextureRect.texture = thunderbirdPIC
 	if thisPlace == "Sloppy Floyd State Park":
+		thisDesc = placeDESC[17]
 		$TextureRect.texture = sloppyFloydPIC
 	$titleLabel.text = thisPlace
-	$descLabel.text = str(onBoard) + " to get on the board\n" + str(toWin) + " to win"
+	$descLabel.text = thisDesc + str(onBoard) + " to get on the board | " + str(toWin) + " to win"
 
 
 
