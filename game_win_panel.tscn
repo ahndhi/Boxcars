@@ -1,0 +1,105 @@
+[gd_scene format=3 uid="uid://dlnqj4xqtgv43"]
+
+[ext_resource type="Script" uid="uid://bqji1tjgslqu4" path="res://game_win_panel.gd" id="1_pjqx4"]
+[ext_resource type="FontFile" uid="uid://bne4s34eh2v67" path="res://fonts/PaletteMosaic-Regular.ttf" id="2_nuhfx"]
+[ext_resource type="FontFile" uid="uid://crahv0xoteach" path="res://fonts/Mansalva-Regular.ttf" id="3_nuhfx"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nwnlq"]
+bg_color = Color(0.15294118, 0.41568628, 0.48235294, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_color = Color(0, 0, 0, 0.37254903)
+shadow_size = 3
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_nwnlq"]
+particle_flag_disable_z = true
+gravity = Vector3(0, -72.2, 0)
+tangential_accel_min = -10.430002
+tangential_accel_max = 11.049997
+
+[node name="GameWinPanel" type="Control" unique_id=590342154]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_pjqx4")
+
+[node name="Panel" type="Panel" parent="." unique_id=968039470]
+layout_mode = 0
+offset_left = 35.0
+offset_top = 85.0
+offset_right = 505.0
+offset_bottom = 845.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_nwnlq")
+
+[node name="Label" type="Label" parent="." unique_id=1933278961]
+layout_mode = 0
+offset_left = 35.0
+offset_top = 146.0
+offset_right = 505.0
+offset_bottom = 277.0
+theme_override_colors/font_color = Color(0.8352941, 0.6117647, 0.21568628, 1)
+theme_override_fonts/font = ExtResource("2_nuhfx")
+theme_override_font_sizes/font_size = 100
+text = "Winner!"
+horizontal_alignment = 1
+
+[node name="ScoreLabel" type="Label" parent="." unique_id=373249109]
+layout_mode = 0
+offset_left = 35.0
+offset_top = 354.0
+offset_right = 505.0
+offset_bottom = 469.0
+theme_override_colors/font_color = Color(0.8039216, 0.19607843, 0, 1)
+theme_override_fonts/font = ExtResource("3_nuhfx")
+theme_override_font_sizes/font_size = 72
+horizontal_alignment = 1
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="." unique_id=67940705]
+position = Vector2(68, 263)
+amount = 24
+lifetime = 1.91
+speed_scale = 4.16
+randomness = 0.6
+collision_base_size = 0.0
+trail_enabled = true
+trail_lifetime = 0.7
+process_material = SubResource("ParticleProcessMaterial_nwnlq")
+
+[node name="GPUParticles2D2" type="GPUParticles2D" parent="." unique_id=1412846265]
+position = Vector2(474, 263)
+amount = 24
+lifetime = 1.91
+speed_scale = 4.16
+randomness = 0.6
+collision_base_size = 0.0
+trail_enabled = true
+trail_lifetime = 0.7
+process_material = SubResource("ParticleProcessMaterial_nwnlq")
+
+[node name="NewGameButton" type="Button" parent="." unique_id=1165855912]
+layout_mode = 0
+offset_left = 120.0
+offset_top = 535.0
+offset_right = 420.0
+offset_bottom = 615.0
+theme_override_fonts/font = ExtResource("2_nuhfx")
+theme_override_font_sizes/font_size = 48
+text = "New Game"
+
+[node name="QuitButton" type="Button" parent="." unique_id=502593178]
+layout_mode = 0
+offset_left = 120.0
+offset_top = 659.0
+offset_right = 420.0
+offset_bottom = 739.0
+theme_override_fonts/font = ExtResource("2_nuhfx")
+theme_override_font_sizes/font_size = 48
+text = "Quit"
+
+[connection signal="pressed" from="NewGameButton" to="." method="_on_new_game_button_pressed"]
+[connection signal="pressed" from="QuitButton" to="." method="_on_quit_button_pressed"]

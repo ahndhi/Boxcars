@@ -163,7 +163,7 @@ offset_right = 269.24
 offset_bottom = 468.0
 iconFile = ExtResource("7_vevtq")
 title = "Furpin"
-description = "They filmed an episode of \"Spider Queen' here. You probably haven't heard of it because it never aired."
+description = "They filmed an episode of \"Spider Queen\" here. You probably haven't heard of it because it never aired."
 
 [node name="TravelLocation11" parent="." unique_id=1169667931 instance=ExtResource("14_mtpht")]
 visible = false

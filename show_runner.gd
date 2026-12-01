@@ -64,6 +64,8 @@ func start_a_new_game(fresh : bool = false, onBoard : int = 100, winScore : int 
 		storeItems = {}
 		$Travel.clean_map()
 		$Town.resetTowns()
+		$PreBattle.reset_PreBattle()
+	$GameWinPanel.visible = false
 	$FarkleMenu.visible = false
 	$"main-slotstyle".score = 0
 	$"main-slotstyle".totalScore = 0
@@ -90,13 +92,14 @@ func _on_mainslotstyle_farkled() -> void:
 
 
 func _on_win_menu_win_continue() -> void:
+	$WinMenu.visible = false
 	if playerLocation == 1:
-		$WinMenu.visible = false
 		$Travel.draw_locations()
 		$Travel.player_choice(playerLocation)
 		$Travel.visible = true
+	elif playerLocation == 17:
+		$GameWinPanel.winner(trueScore)
 	else:
-		$WinMenu.visible = false
 		$Town.visible = true
 
 
