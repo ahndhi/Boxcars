@@ -25,18 +25,18 @@ script = ExtResource("1_7n0ed")
 
 [node name="Panel" type="Panel" parent="." unique_id=1145536848]
 layout_mode = 0
-offset_left = 66.0
-offset_top = 144.0
-offset_right = 474.0
-offset_bottom = 790.0
+offset_left = 57.0
+offset_top = 94.0
+offset_right = 483.0
+offset_bottom = 816.0
 theme_override_styles/panel = SubResource("StyleBoxFlat_qq4rx")
 
 [node name="ContButton" type="Button" parent="." unique_id=1504481509]
 layout_mode = 0
 offset_left = 163.0
-offset_top = 676.0
+offset_top = 691.0
 offset_right = 375.0
-offset_bottom = 768.0
+offset_bottom = 783.0
 theme_override_fonts/font = ExtResource("2_hipj8")
 theme_override_font_sizes/font_size = 57
 text = "Go!"
@@ -45,13 +45,13 @@ text = "Go!"
 custom_minimum_size = Vector2(408, 96)
 layout_mode = 0
 offset_left = 66.0
-offset_top = 426.0
+offset_top = 387.0
 offset_right = 474.0
-offset_bottom = 522.0
+offset_bottom = 483.0
 theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_constants/line_spacing = -10
+theme_override_constants/line_spacing = -8
 theme_override_fonts/font = ExtResource("2_hipj8")
-theme_override_font_sizes/font_size = 28
+theme_override_font_sizes/font_size = 32
 text = "Behind the Liquor Store"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -60,26 +60,25 @@ autowrap_mode = 2
 [node name="descLabel" type="Label" parent="." unique_id=1154218923]
 custom_minimum_size = Vector2(408, 137)
 layout_mode = 0
-offset_left = 66.0
-offset_top = 522.0
-offset_right = 474.0
-offset_bottom = 647.0
+offset_left = 61.0
+offset_top = 492.0
+offset_right = 479.0
+offset_bottom = 659.0
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_constants/line_spacing = -7
 theme_override_fonts/font = ExtResource("3_l0arl")
 theme_override_font_sizes/font_size = 24
-text = "It smells like stale beer and there are hundreds of empty mini bottles.
-100 to get on the board
-500 to win"
+text = "Misty's been working the lot since \\'72. She could be described as a \\\"crucial piece of transnational transportation infrastructre.\\\"\\n
+dsfsdfgsdgsg"
 horizontal_alignment = 1
 autowrap_mode = 2
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=2068441514]
 layout_mode = 0
 offset_left = 75.0
-offset_top = 155.0
+offset_top = 116.0
 offset_right = 465.0
-offset_bottom = 425.0
+offset_bottom = 386.0
 texture = ExtResource("4_qvpvi")
 expand_mode = 3
 

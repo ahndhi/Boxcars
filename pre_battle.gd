@@ -2,22 +2,22 @@ extends Control
 var PLACES : Array = [
 	"Rat Holler",
 	"Behind Lumple Liquors",
-	"The Alley Behind Third",
-	"ENBY Skunk Ape Depot",
-	"Komissar Karl's Krazy Carnival",
+	"The Alley\nBehind Third",
+	"ENBY Skunk Ape\nFreight Depot",
+	"Komissar Karl's\nKrazy Carnival",
 	"Jenny Haniver Cannery",
 	"Pete's Beets",
 	"Outside the Pink",
 	"Municipal Recreation Zone #2",
-	"Uncle Pocano and His Noodle Wagon",
+	"Uncle Pocano and\nHis Noodle Wagon",
 	"Spebble's at Exit 82",
 	"Under Myrtle St. Bridge",
-	"First Baptist Playground, around Midnight",
-	"The Woods Behind Belk's",
+	"First Baptist Play Place, after dark",
+	"The Woods\nBehind Belk's",
 	"Pankkake Palace",
 	"Toby's Iowa-style Pizza's Dumpster",
-	"Thunderbird Inn, Room #185",
-	"Sloppy Floyd State Park"
+	"Thunderbird Inn,\nRoom #185",
+	"Sloppy Floyd\nState Park"
 ]
 var ratHollerPIC = preload("res://art/locations/ratholler.png")
 var liquorStorePIC = preload("res://art/locations/liquorstore.png")
@@ -42,7 +42,7 @@ var placeDESC : Array = [
 	"It smells like stale beer and rat shit. Allegedly, the first kids who squatted here found the former owner's corpse.\n",
 	"No expired beer in this dumpster. Just a lot of empty minis.\n",
 	"It's practically an entertainment district back here.\n",
-	"The bulls here are blind, but the lake of whiskey is tapped at the source by VCs, and the lake of stew is just a swamp.\n",
+	"The bulls here are blind, but the lake of whiskey is tapped at the source by VCs, and the lake of stew is just a swamp behind the slaughterhouse.\n",
 	"Best be kareful! The rides are always shedding knuts.\n",
 	"World's Finest Carp! Their patented canning slurry turns most of the bones to jelly!\n",
 	"Are you dying, or have you just been eating beets?\n",
@@ -50,12 +50,12 @@ var placeDESC : Array = [
 	"Manage your expectations, citizen.\n",
 	"I seen 'em like 20 times this year, but \'08 was definitely the... Yo, you wanna suck off my tank, bro?\n",
 	"Misty's been working the lot since \'72. She could be described as a \"crucial piece of transnational transportation infrastructre.\"\n",
-	"The homebums on the western side have figured out how to charge their phones from a streetlight, and they'll die before they let some east side fuck learn their secrets.\n",
+	"The homebums on the western side figured out how to charge their phones from a streetlight, and they'd sooner die than let some east side fuck learn their secrets.\n",
 	"Jesus isn't watching. Not because it's late, he just doesn't like Baptists.\n",
 	"Truants and vagrants love it so! There's even a couch.\n",
-	"Everything is simultaneously greasy and sticky. Don't ask for waffles unless you want to fist fight a 60-year-old waitress.\n",
+	"Everything is greasy but also sticky. Don't ask for waffles unless you want to fist fight a 60-year-old waitress.\n",
 	"It's kind of a like an open-face bologna sandwich with ketchup.\n",
-	"AC don't work, and the health department says we can't let people in the pool anymore.\n",
+	"AC don't work, and the health department says we can't let people in the pool no more.\n",
 	"Stick around after dark to meet some nice young men!\n"
 ]
 
@@ -81,13 +81,13 @@ func show_stats(onBoard,toWin):
 	if thisPlace == "Behind Lumple Liquors":
 		thisDesc = placeDESC[1]
 		$TextureRect.texture = liquorStorePIC
-	if thisPlace == "The Alley Behind Third":
+	if thisPlace == "The Alley\nBehind Third":
 		thisDesc = placeDESC[2]
 		$TextureRect.texture = alleyPIC
-	if thisPlace == "ENBY Skunk Ape Depot":
+	if thisPlace == "ENBY Skunk Ape\nFreight Depot":
 		thisDesc = placeDESC[3]
 		$TextureRect.texture = enbyPIC
-	if thisPlace == "Komissar Karl's Krazy Carnival":
+	if thisPlace == "Komissar Karl's\nKrazy Carnival":
 		thisDesc = placeDESC[4]
 		$TextureRect.texture = carnivalPIC
 	if thisPlace == "Jenny Haniver Cannery":
@@ -102,7 +102,7 @@ func show_stats(onBoard,toWin):
 	if thisPlace == "Municipal Recreation Zone #2":
 		thisDesc = placeDESC[8]
 		$TextureRect.texture = municipalPIC
-	if thisPlace == "Uncle Pocano and His Noodle Wagon":
+	if thisPlace == "Uncle Pocano and\nHis Noodle Wagon":
 		thisDesc = placeDESC[9]
 		$TextureRect.texture = jamBandPIC
 	if thisPlace == "Spebble's at Exit 82":
@@ -111,10 +111,10 @@ func show_stats(onBoard,toWin):
 	if thisPlace == "Under Myrtle St. Bridge":
 		thisDesc = placeDESC[11]
 		$TextureRect.texture = underABridgePIC
-	if thisPlace == "First Baptist Playground, around Midnight":
+	if thisPlace == "First Baptist Play Place, after dark":
 		thisDesc = placeDESC[12]
 		$TextureRect.texture = playgroundPIC
-	if thisPlace == "The Woods Behind Belk's":
+	if thisPlace == "The Woods\nBehind Belk's":
 		thisDesc = placeDESC[13]
 		$TextureRect.texture = belkWoodsPIC
 	if thisPlace == "Pankkake Palace":
@@ -123,14 +123,14 @@ func show_stats(onBoard,toWin):
 	if thisPlace == "Toby's Iowa-style Pizza's Dumpster":
 		thisDesc = placeDESC[15]
 		$TextureRect.texture = dumpsterPIC
-	if thisPlace == "Thunderbird Inn, Room #185":
+	if thisPlace == "Thunderbird Inn,\nRoom #185":
 		thisDesc = placeDESC[16]
 		$TextureRect.texture = thunderbirdPIC
-	if thisPlace == "Sloppy Floyd State Park":
+	if thisPlace == "Sloppy Floyd\nState Park":
 		thisDesc = placeDESC[17]
 		$TextureRect.texture = sloppyFloydPIC
 	$titleLabel.text = thisPlace
-	$descLabel.text = thisDesc + str(onBoard) + " to get on the board | " + str(toWin) + " to win"
+	$descLabel.text = thisDesc + str(onBoard*10) + " to get on the board | " + str(toWin*100) + " to win"
 
 
 
