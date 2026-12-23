@@ -6,12 +6,20 @@ var storeItems : Dictionary = {}
 
 var  TheDice : Array = [
 	[1,2,3,4,5,6], #1,2,3,4,5,6
-	[1,1,1,1,1,1],
-	[1,1,1,1,1,1],
-	[1,1,1,1,1,1],
-	[1,1,1,1,1,1],
-	[1,1,1,1,1,1]	
+	[1,2,3,4,5,6],
+	[1,2,3,4,5,6],
+	[1,2,3,4,5,6],
+	[1,2,3,4,5,6],
+	[1,2,3,4,5,6]	
 ]
+#var  TheDice : Array = [
+	#[1,2,3,4,5,6], #1,2,3,4,5,6
+	#[1,1,1,1,1,1],
+	#[1,1,1,1,1,1],
+	#[1,1,1,1,1,1],
+	#[1,1,1,1,1,1],
+	#[1,1,1,1,1,1]
+#]
 
 var TheWeights : Array = [
 	PackedFloat32Array([1.0,1.0,1.0,1.0,1.0,1.0]),
@@ -160,7 +168,9 @@ func _on_town_go_to_store(emitter) -> void:
 		var item1 = itemChoices.pick_random()
 		itemChoices.erase(item1)
 		var item2 = itemChoices.pick_random()
-		storeItems[emitter] = [item1,item2]
+		itemChoices.erase(item2)
+		var item3 = itemChoices.pick_random()
+		storeItems[emitter] = [item1,item2,item3]
 	$Town.visible = false
 	$store.visible = true
 	$store.prepare_store(allTheDice,allTheWeights,allTheColors,trueScore,emitter,storeItems[emitter])

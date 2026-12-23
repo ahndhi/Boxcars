@@ -1,0 +1,121 @@
+[gd_scene format=3 uid="uid://bmxbu4m25geng"]
+
+[ext_resource type="Texture2D" uid="uid://ltl0q075v2lu" path="res://art/encyclopaediaofc00boss_0053-1.jpg" id="1_ia0g5"]
+[ext_resource type="Script" uid="uid://btipi7rwyv5tl" path="res://start_menu.gd" id="1_v2mkm"]
+[ext_resource type="FontFile" uid="uid://bne4s34eh2v67" path="res://fonts/PaletteMosaic-Regular.ttf" id="2_vpdu5"]
+[ext_resource type="Shader" uid="uid://bihu3otb420ec" path="res://start_menu.gdshader" id="3_ctwoq"]
+[ext_resource type="PackedScene" uid="uid://wyl1j3085ovr" path="res://dice-slotstyle.tscn" id="4_ctwoq"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nwnlq"]
+bg_color = Color(0.8352941, 0.6117647, 0.21568628, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_color = Color(0, 0, 0, 0.47058824)
+shadow_size = 3
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_so4mo"]
+bg_color = Color(0.15294118, 0.41568628, 0.48235294, 1)
+skew = Vector2(0, 0.035)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+shadow_color = Color(0, 0, 0, 0.47058824)
+shadow_size = 2
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_tdgb5"]
+shader = ExtResource("3_ctwoq")
+
+[node name="StartMenu" type="Control" unique_id=2026297269]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_v2mkm")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=335435231]
+layout_mode = 0
+offset_left = -176.0
+offset_top = -35.0
+offset_right = 677.84973
+offset_bottom = 1157.0
+texture = ExtResource("1_ia0g5")
+expand_mode = 1
+
+[node name="Panel" type="Panel" parent="." unique_id=581899586]
+layout_mode = 0
+offset_left = 30.0
+offset_top = 85.0
+offset_right = 510.0
+offset_bottom = 875.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_nwnlq")
+
+[node name="Panel2" type="Panel" parent="." unique_id=721495724]
+layout_mode = 0
+offset_left = 90.0
+offset_top = 150.0
+offset_right = 450.0
+offset_bottom = 290.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_so4mo")
+
+[node name="Label" type="Label" parent="." unique_id=1377695072]
+material = SubResource("ShaderMaterial_tdgb5")
+layout_mode = 0
+offset_left = 114.0
+offset_top = 166.0
+offset_right = 426.0
+offset_bottom = 274.0
+theme_override_fonts/font = ExtResource("2_vpdu5")
+theme_override_font_sizes/font_size = 74
+text = "Boxcars"
+
+[node name="Dice1" parent="." unique_id=521593584 instance=ExtResource("4_ctwoq")]
+position = Vector2(88, 330)
+
+[node name="Dice2" parent="." unique_id=1035188183 instance=ExtResource("4_ctwoq")]
+position = Vector2(163, 450)
+
+[node name="Dice3" parent="." unique_id=1072978267 instance=ExtResource("4_ctwoq")]
+position = Vector2(238, 330)
+
+[node name="Dice4" parent="." unique_id=2056539362 instance=ExtResource("4_ctwoq")]
+position = Vector2(313, 450)
+
+[node name="Dice5" parent="." unique_id=1501924603 instance=ExtResource("4_ctwoq")]
+position = Vector2(388, 330)
+
+[node name="Dice6" parent="." unique_id=462876292 instance=ExtResource("4_ctwoq")]
+position = Vector2(238, 570)
+
+[node name="NewGameButton" type="Button" parent="." unique_id=471137195]
+layout_mode = 0
+offset_left = 55.0
+offset_top = 676.0
+offset_right = 489.0
+offset_bottom = 754.0
+theme_override_fonts/font = ExtResource("2_vpdu5")
+theme_override_font_sizes/font_size = 48
+text = "New Game"
+
+[node name="QuitButton" type="Button" parent="." unique_id=213305488]
+layout_mode = 0
+offset_left = 55.0
+offset_top = 772.0
+offset_right = 489.0
+offset_bottom = 850.0
+theme_override_fonts/font = ExtResource("2_vpdu5")
+theme_override_font_sizes/font_size = 48
+text = "Quit"
+
+[connection signal="dropped" from="Dice1" to="." method="dice_dropped"]
+[connection signal="dropped" from="Dice2" to="." method="dice_dropped"]
+[connection signal="dropped" from="Dice3" to="." method="dice_dropped"]
+[connection signal="dropped" from="Dice4" to="." method="dice_dropped"]
+[connection signal="dropped" from="Dice5" to="." method="dice_dropped"]
+[connection signal="dropped" from="Dice6" to="." method="dice_dropped"]
+[connection signal="pressed" from="NewGameButton" to="." method="_on_new_game_button_pressed"]
+[connection signal="pressed" from="QuitButton" to="." method="_on_quit_button_pressed"]

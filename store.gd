@@ -108,8 +108,8 @@ func prepare_store(diceValues : Array, diceWeights : Array, diceColors : Array, 
 	money = rcvMoney
 	$MoneyLabel.text = "$" + str(money)
 	var dicePos = Vector2(58,120)
-	var itemPos = Vector2(50,329)
-	var totalItems : int = 2
+	var itemPos = Vector2(44,329)
+	var totalItems : int = 3
 	var itemList : Array = []
 	for i in 6:
 		var diceInst = diceScn.instantiate()
@@ -132,17 +132,20 @@ func prepare_store(diceValues : Array, diceWeights : Array, diceColors : Array, 
 	if chooseItems == [-1]:
 		itemList.append(items.pick_random())
 		itemList.append(items.pick_random())
+		itemList.append(items.pick_random())
 	else:
 		for item in chooseItems:
 			itemList.append(items[item])
-		if chooseItems.size() < 2:
+		if chooseItems.size() < totalItems:
+			#for i in (totalItems - chooseItems.size()):
+				#chooseItems.append(chooseItems.pick_random())
 			totalItems = chooseItems.size()
 	for i in totalItems:
 		var itemInst = itemScn.instantiate()
 		itemInst.prep_item(itemList[i],i)
 		itemInst.position = itemPos
 		itemInst.connect("item_bought", on_item_bought)
-		itemPos.x += 228
+		itemPos.x += 156
 		activeItems.append(itemInst)
 		$ItemContainer.add_child(itemInst)
 

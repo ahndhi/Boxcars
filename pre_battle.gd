@@ -130,7 +130,7 @@ func show_stats(onBoard,toWin):
 		thisDesc = placeDESC[17]
 		$TextureRect.texture = sloppyFloydPIC
 	$titleLabel.text = thisPlace
-	$descLabel.text = thisDesc + str(onBoard*10) + " to get on the board | " + str(toWin*100) + " to win"
+	$descLabel.text = thisDesc + str(onBoard) + " to get on the board | " + str(toWin) + " to win"
 
 
 

@@ -52,17 +52,17 @@ texture = ExtResource("1_c176v")
 
 [node name="Panel" type="Panel" parent="." unique_id=627310973]
 layout_mode = 0
-offset_left = 37.0
+offset_left = 36.0
 offset_top = 107.0
-offset_right = 503.0
+offset_right = 504.0
 offset_bottom = 943.0
 theme_override_styles/panel = SubResource("StyleBoxFlat_nwnlq")
 
 [node name="Panel2" type="Panel" parent="." unique_id=375825258]
 layout_mode = 0
-offset_left = 37.0
+offset_left = 36.0
 offset_top = 22.0
-offset_right = 503.0
+offset_right = 504.0
 offset_bottom = 96.0
 theme_override_styles/panel = SubResource("StyleBoxFlat_x7ts4")
 

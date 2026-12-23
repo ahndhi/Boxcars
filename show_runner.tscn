@@ -9,6 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://dtvhvx0uvmix5" path="res://travel.tscn" id="6_xq4d8"]
 [ext_resource type="PackedScene" uid="uid://ci168ca6u72tb" path="res://town.tscn" id="7_symol"]
 [ext_resource type="PackedScene" uid="uid://dlnqj4xqtgv43" path="res://game_win_panel.tscn" id="9_0478r"]
+[ext_resource type="PackedScene" uid="uid://bmxbu4m25geng" path="res://start_menu.tscn" id="10_tdgb5"]
 
 [node name="ShowRunner" type="Node" unique_id=1232903433]
 script = ExtResource("1_uwvbc")
@@ -36,6 +37,8 @@ visible = false
 [node name="GameWinPanel" parent="." unique_id=590342154 instance=ExtResource("9_0478r")]
 visible = false
 
+[node name="StartMenu" parent="." unique_id=2026297269 instance=ExtResource("10_tdgb5")]
+
 [connection signal="farkled" from="main-slotstyle" to="." method="_on_mainslotstyle_farkled"]
 [connection signal="request_dice" from="main-slotstyle" to="." method="_on_mainslotstyle_request_dice"]
 [connection signal="winRound" from="main-slotstyle" to="." method="_on_mainslotstyle_win_round"]
@@ -50,3 +53,4 @@ visible = false
 [connection signal="go_to_store" from="Town" to="." method="_on_town_go_to_store"]
 [connection signal="newGameFromWin" from="GameWinPanel" to="." method="start_a_new_game"]
 [connection signal="quitGameFromWin" from="GameWinPanel" to="." method="_on_farkle_menu_quit_game"]
+[connection signal="start_game" from="StartMenu" to="." method="start_a_new_game"]

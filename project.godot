@@ -12,7 +12,7 @@ config_version=5
 
 config/name="Boxcars"
 run/main_scene="uid://dw0cakwnqvync"
-config/features=PackedStringArray("4.7", "Mobile")
+config/features=PackedStringArray("4.8", "Mobile")
 config/icon="res://icon.svg"
 
 [display]

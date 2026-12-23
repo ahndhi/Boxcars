@@ -3,9 +3,9 @@
 [ext_resource type="Texture2D" uid="uid://c52q28gmautgu" path="res://art/encyclopaediaofc00boss_0051.jpg" id="1_dwdjc"]
 [ext_resource type="Script" uid="uid://cf6f8fbfll3hi" path="res://town.gd" id="1_nki3b"]
 [ext_resource type="Texture2D" uid="uid://clky62arhqo3x" path="res://art/towns/bathburg.png" id="2_dwdjc"]
-[ext_resource type="Shader" uid="uid://ctllw1oyjfuxg" path="res://town-pulse.gdshader" id="3_gwqsq"]
 [ext_resource type="FontFile" uid="uid://bne4s34eh2v67" path="res://fonts/PaletteMosaic-Regular.ttf" id="3_lxbdl"]
 [ext_resource type="Texture2D" uid="uid://bbufcbnydvx0v" path="res://art/store-icon.png" id="4_nki3b"]
+[ext_resource type="Shader" uid="uid://b2rv31udw6oj0" path="res://title-pulse.gdshader" id="4_ypel8"]
 [ext_resource type="Texture2D" uid="uid://jy41i4n54ons" path="res://art/roller-icon.png" id="6_tkreh"]
 [ext_resource type="Texture2D" uid="uid://bivrgo6copmnj" path="res://art/towns/jopronis.png" id="7_525j1"]
 [ext_resource type="Texture2D" uid="uid://dhs2ys1fuw31m" path="res://art/towns/sportsylvania.png" id="8_mqebe"]
@@ -35,7 +35,7 @@ shadow_color = Color(0, 0, 0, 0.38431373)
 shadow_size = 3
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_j2u2x"]
-shader = ExtResource("3_gwqsq")
+shader = ExtResource("4_ypel8")
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_nwnlq"]
 
@@ -48,7 +48,7 @@ shader = ExtResource("3_gwqsq")
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4gmip"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_lces6"]
-shader = ExtResource("3_gwqsq")
+shader = ExtResource("4_ypel8")
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_j2u2x"]
 
@@ -61,7 +61,7 @@ shader = ExtResource("3_gwqsq")
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_1gemi"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_j4vhh"]
-shader = ExtResource("3_gwqsq")
+shader = ExtResource("4_ypel8")
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_yqyj6"]
 
@@ -74,7 +74,7 @@ shader = ExtResource("3_gwqsq")
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_lxbdl"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_ypel8"]
-shader = ExtResource("3_gwqsq")
+shader = ExtResource("4_ypel8")
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_x0j2p"]
 
@@ -161,7 +161,6 @@ offset_bottom = 940.0
 theme_override_styles/panel = SubResource("StyleBoxFlat_nwnlq")
 
 [node name="bathburg" type="Control" parent="." unique_id=1593336449]
-visible = false
 anchors_preset = 0
 
 [node name="bathburgMap" type="TextureRect" parent="bathburg" unique_id=156212734]
